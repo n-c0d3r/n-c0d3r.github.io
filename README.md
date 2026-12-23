@@ -10,10 +10,10 @@ python -m http.server
 
 | Path | What it is |
 | --- | --- |
-| `index.html` | Intro, AntiMath, featured work, story |
+| `index.html` | Intro, AntiMath, quotes, story |
 | `projects.html` | All projects |
 | `assets/site.css` | Styles, with light and dark colours at the top |
-| `assets/site.js` | Copy-email button |
+| `assets/site.js` | Copy-email button and quotes |
 | `assets/hero.js` | The 3D arch: a WebGL sphere tracer with GGX shading |
 
 The previous version, built with n0d3s and including the blog and portfolio, is on the `legacy-n0d3s` branch.
