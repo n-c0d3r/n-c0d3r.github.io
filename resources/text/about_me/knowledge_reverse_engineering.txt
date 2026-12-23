@@ -1,3 +1,0 @@
-⦿ <span class="info-text-3">Reverse Engineering</span> (Basic)
-        <span class="ex-link-1">Cheat Engine</span>
-        <span class="ex-link-0">x64Dbg</span>

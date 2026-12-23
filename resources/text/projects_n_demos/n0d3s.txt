@@ -1,2 +1,0 @@
-<span class="info-text-3">N0d3s</span>, a set of build tool, libraries,... for web programming and also what I used to build this web.
-<span class="ex-link-4">NodeJS</span> <span class="ex-link-1">JS</span> <span class="ex-link-2">HTML</span> <span class="ex-link-3">CSS</span> <a href="https://github.com/n-c0d3r/n0d3s" class="ex-link-1">GitHub 🔗</a>

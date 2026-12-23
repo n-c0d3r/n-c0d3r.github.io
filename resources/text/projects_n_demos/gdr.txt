@@ -1,2 +1,0 @@
-<span class="info-text-3">GPU-Driven Rendering</span> with Unity SRP.
-<span class="ex-link-2">Unity</span> <span class="ex-link-1">Unity SRP</span> <span class="ex-link-4">Vulkan</span> <span class="ex-link-0">C#</span> <span class="ex-link-3">HLSL</span> <span class="ex-link-5">Unity Shaderlab</span> <a href="https://www.youtube.com/watch?v=Phhg8GvmpT4" class="ex-link-5">Youtube 🔗</a>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects by NCoder</title>
+  <meta name="description" content="AntiMath, render engines, C++ libraries, graphics demos, animation work and games by NCoder.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Projects by NCoder">
+  <meta property="og:description" content="AntiMath, render engines, C++ libraries, graphics demos, animation work and games by NCoder.">
+  <meta name="theme-color" content="#00d8f8">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Quicksand-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="band">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="NCoder, home">
+          <svg viewBox="0 0 4 3" fill="currentColor" aria-hidden="true"><path d="M0 3V2A2 2 0 0 1 4 2V3A1 1 0 0 1 3 2A1 1 0 0 0 1 2A1 1 0 0 1 0 3Z"/></svg>
+          <span>NCoder</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="index.html">About</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <div class="page-title">
+        <h1>Projects</h1>
+        <p>What I’m building now, then the engines, libraries, demos and games that led to it.</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="antimath">
+      <div class="wrap antimath-short">
+        <div>
+          <h2>AntiMath</h2>
+          <p class="big">Normal math sits on the page and waits for a genius. I want math that goes looking by itself. I call it AntiMath.</p>
+          <p>This is very early. I have no working prototype yet. I am studying the first Runes right now.</p>
+          <p><a href="https://antimath.github.io/">Visit antimath.github.io</a></p>
+        </div>
+        <a class="shot" href="https://antimath.github.io/"><img src="assets/img/antimath-home.webp" width="1920" height="1080" alt="The AntiMath site: four glowing red glass triangles and the headline Math needs more primitives" loading="lazy"></a>
+      </div>
+    </section>
+
+    <div class="wrap section">
+      <section class="group">
+        <div class="feature">
+          <a class="shot" href="https://www.youtube.com/watch?v=_oPfejvvoxc"><img src="assets/img/oit-vg.webp" width="1600" height="906" alt="NRE rendering transparent virtual geometry" loading="lazy"></a>
+          <div>
+            <h2>NRE</h2>
+            <p>My render engine. It started on DirectX 11 with cascaded shadows and physically based lighting, and now has a DirectX 12 pipeline with render graphs, virtual geometry and order-independent transparency.</p>
+            <p class="muted">C++20, CMake</p>
+            <p><a href="https://github.com/n-c0d3r/NRE">GitHub</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Engines, libraries, frameworks</h2>
+        <div class="grid">
+          <article class="project">
+            <a class="shot logo" href="https://github.com/n-c0d3r/NRHI"><img src="assets/img/nrhi.webp" width="686" height="693" alt="NRHI" loading="lazy"></a>
+            <h3>NRHI</h3>
+            <p>A render hardware interface: one API over several graphics APIs, with its own shading language.</p>
+            <p class="tech">C++20, CMake, DirectX 11, DirectX 12</p>
+            <a href="https://github.com/n-c0d3r/NRHI" aria-label="NRHI on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://github.com/n-c0d3r/NCPP"><img src="assets/img/ncpp.webp" width="1000" height="572" alt="NCPP" loading="lazy"></a>
+            <h3>NCPP</h3>
+            <p>The base library under my engine work.</p>
+            <p class="tech">C++20, CMake, memory management, smart object references</p>
+            <a href="https://github.com/n-c0d3r/NCPP" aria-label="NCPP on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://github.com/n-c0d3r/NMath"><img src="assets/img/nmath.webp" width="1000" height="578" alt="NMath" loading="lazy"></a>
+            <h3>NMath</h3>
+            <p>A math library for game engines.</p>
+            <p class="tech">C++20, CMake, SIMD</p>
+            <a href="https://github.com/n-c0d3r/NMath" aria-label="NMath on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://github.com/n-c0d3r/NTS"><img src="assets/img/nts.webp" width="623" height="344" alt="NTS" loading="lazy"></a>
+            <h3>NTS</h3>
+            <p>A fiber-based task system.</p>
+            <p class="tech">C++20, CMake</p>
+            <a href="https://github.com/n-c0d3r/NTS" aria-label="NTS on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://github.com/n-c0d3r/NSurface"><img src="assets/img/nsurface.webp" width="1383" height="771" alt="NSurface" loading="lazy"></a>
+            <h3>NSurface</h3>
+            <p>A surface and window library.</p>
+            <p class="tech">C++20, CMake</p>
+            <a href="https://github.com/n-c0d3r/NSurface" aria-label="NSurface on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://github.com/INGTechnologies/ING"><img src="assets/img/ing.webp" width="1000" height="572" alt="ING" loading="lazy"></a>
+            <h3>ING</h3>
+            <p>A game engine for Windows.</p>
+            <p class="tech">C++17, C#, DirectX 11</p>
+            <a href="https://github.com/INGTechnologies/ING" aria-label="ING on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://github.com/N1ghtTeam/NFramework"><img src="assets/img/nframework.webp" width="924" height="518" alt="NFramework" loading="lazy"></a>
+            <h3>NFramework</h3>
+            <p>A web framework where client and server share one codebase, with its own language, NLC. It grew out of NCode.</p>
+            <p class="tech">Node.js, Express, Socket.io, NLC, EJS</p>
+            <a href="https://github.com/N1ghtTeam/NFramework" aria-label="NFramework on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot wordmark" href="https://github.com/n-c0d3r/NCode" aria-hidden="true" tabindex="-1">NCode</a>
+            <h3>NCode</h3>
+            <p>A website on my first web framework, with the remote procedure calls of Unity multiplayer brought to the web.</p>
+            <p class="tech">JavaScript, RPC</p>
+            <a href="https://github.com/n-c0d3r/NCode" aria-label="NCode on GitHub">GitHub</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://github.com/n-c0d3r/n0d3s"><img src="assets/img/n0d3s.webp" width="1000" height="572" alt="N0d3s" loading="lazy"></a>
+            <h3>N0d3s</h3>
+            <p>Build tools and libraries for the web. It built the first version of this site.</p>
+            <p class="tech">Node.js, JavaScript, HTML, CSS</p>
+            <a href="https://github.com/n-c0d3r/n0d3s" aria-label="N0d3s on GitHub">GitHub</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Computer graphics</h2>
+        <div class="grid">
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=Phhg8GvmpT4"><img src="assets/img/gdr.webp" width="1000" height="560" alt="GPU-driven rendering" loading="lazy"></a>
+            <h3>GPU-driven rendering</h3>
+            <p>Built on Unity’s Scriptable Render Pipeline.</p>
+            <p class="tech">Unity SRP, Vulkan, C#, HLSL, ShaderLab</p>
+            <a href="https://www.youtube.com/watch?v=Phhg8GvmpT4" aria-label="GPU-driven rendering on YouTube">YouTube</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=bT3vQ93ZZpQ"><img src="assets/img/depth-pyramid.webp" width="1000" height="563" alt="Depth pyramid" loading="lazy"></a>
+            <h3>Depth pyramid</h3>
+            <p>Part of the GPU-driven rendering work.</p>
+            <p class="tech">Unity SRP</p>
+            <a href="https://www.youtube.com/watch?v=bT3vQ93ZZpQ" aria-label="Depth pyramid on YouTube">YouTube</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=cJYO5oo_A3o&amp;t=70s"><img src="assets/img/mesh-clustering.webp" width="1000" height="563" alt="Mesh clustering" loading="lazy"></a>
+            <h3>Mesh clustering</h3>
+            <p>Part of the GPU-driven rendering work.</p>
+            <p class="tech">Unity SRP</p>
+            <a href="https://www.youtube.com/watch?v=cJYO5oo_A3o&amp;t=70s" aria-label="Mesh clustering on YouTube">YouTube</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=p6w_qwCLJYc"><img src="assets/img/cook-torrance.webp" width="1000" height="572" alt="Physically based shading" loading="lazy"></a>
+            <h3>Physically based shading</h3>
+            <p>Shading with the GGX BRDF.</p>
+            <p class="tech">C++17, CMake, DirectX 11, HLSL</p>
+            <a href="https://www.youtube.com/watch?v=p6w_qwCLJYc" aria-label="Physically based shading on YouTube">YouTube</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Animation</h2>
+        <div class="grid">
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=0jOpu6XEZ58"><img src="assets/img/foot-placement.webp" width="1000" height="572" alt="Foot placement" loading="lazy"></a>
+            <h3>Foot placement</h3>
+            <p>Character feet that follow the ground.</p>
+            <p class="tech">Unreal Engine 5, C++, Blueprint</p>
+            <a href="https://www.youtube.com/watch?v=0jOpu6XEZ58" aria-label="Foot placement on YouTube">YouTube</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=FbWhEf3iBuk"><img src="assets/img/distance-matching.webp" width="1000" height="572" alt="Distance matching" loading="lazy"></a>
+            <h3>Distance matching</h3>
+            <p>The distance matching animation technique.</p>
+            <p class="tech">Unreal Engine 5, C++, Blueprint</p>
+            <a href="https://www.youtube.com/watch?v=FbWhEf3iBuk" aria-label="Distance matching on YouTube">YouTube</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=PmepmEqGyxQ"><img src="assets/img/aa.webp" width="1000" height="572" alt="Advanced locomotion" loading="lazy"></a>
+            <h3>Advanced locomotion</h3>
+            <p>Locomotion animation for a character.</p>
+            <p class="tech">Unreal Engine 5, C++, Blueprint</p>
+            <a href="https://www.youtube.com/watch?v=PmepmEqGyxQ" aria-label="Advanced locomotion on YouTube">YouTube</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="group">
+        <h2>Games and demos</h2>
+        <div class="grid">
+          <article class="project">
+            <a class="shot" href="https://play.google.com/store/apps/details?id=com.DNGames.Ohhh_Remake"><img src="assets/img/ohhh.webp" width="1000" height="572" alt="Ohhh" loading="lazy"></a>
+            <h3>Ohhh</h3>
+            <p>A casual mobile game.</p>
+            <p class="tech">Unity, C#</p>
+            <a href="https://play.google.com/store/apps/details?id=com.DNGames.Ohhh_Remake" aria-label="Ohhh on Google Play">Google Play</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=ROBR3i-oPm0"><img src="assets/img/ohhh2.webp" width="1000" height="578" alt="Ohhh 2" loading="lazy"></a>
+            <h3>Ohhh 2</h3>
+            <p>Character controller and animation for the sequel.</p>
+            <p class="tech">Unity, C#</p>
+            <a href="https://www.youtube.com/watch?v=ROBR3i-oPm0" aria-label="Ohhh 2 on YouTube">YouTube</a>
+          </article>
+          <article class="project">
+            <a class="shot" href="https://www.youtube.com/watch?v=8yr5bNBZKJs"><img src="assets/img/bhop.webp" width="1000" height="558" alt="Bunny hopping" loading="lazy"></a>
+            <h3>Bunny hopping</h3>
+            <p>Character bhopping with a first-person character.</p>
+            <p class="tech">Unity, C#</p>
+            <a href="https://www.youtube.com/watch?v=8yr5bNBZKJs" aria-label="Bunny hopping on YouTube">YouTube</a>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="band site-footer" id="contact">
+    <div class="wrap">
+      <h2>Say hello.</h2>
+      <button class="email" type="button" data-copy="ncoderft3t@outlook.com" title="Copy email address">ncoderft3t@outlook.com</button>
+      <p class="copy-status" role="status" data-copy-status></p>
+      <ul class="social">
+        <li><a href="https://github.com/n-c0d3r">GitHub</a></li>
+        <li><a href="https://www.youtube.com/@n-c0d3r">YouTube</a></li>
+        <li><a href="https://www.linkedin.com/in/ncoderft3t/">LinkedIn</a></li>
+        <li><a href="https://x.com/NcoderFT3T">X</a></li>
+        <li><a href="https://www.facebook.com/tao.sang.543">Facebook</a></li>
+      </ul>
+      <svg class="mark" viewBox="0 0 4 3" aria-hidden="true"><path d="M0 3V2A2 2 0 0 1 4 2V3A1 1 0 0 1 3 2A1 1 0 0 0 1 2A1 1 0 0 1 0 3Z"/></svg>
+    </div>
+  </footer>
+</body>
+</html>

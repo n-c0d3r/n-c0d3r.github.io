@@ -1,2 +1,0 @@
-<span class="info-text-3">Distance Matching</span> animation technique in Unreal Engine 5.
-<span class="ex-link-2">Unreal Engine 5</span> <span class="ex-link-0">C++</span> <span class="ex-link-1">Blueprint</span> <a href="https://www.youtube.com/watch?v=FbWhEf3iBuk" class="ex-link-5">Youtube 🔗</a>

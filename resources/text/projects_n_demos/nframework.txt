@@ -1,2 +1,0 @@
-<span class="info-text-3">NFramework</span>, a cross-side web framework.
-<span class="ex-link-4">NodeJS</span> <span class="ex-link-3">Express</span> <span class="ex-link-5">Socket.io</span> <span class="ex-link-0">NLC</span> <span class="ex-link-1">JS</span> <span class="ex-link-2">EJS</span> <a href="https://github.com/N1ghtTeam/NFramework" class="ex-link-1">GitHub 🔗</a>

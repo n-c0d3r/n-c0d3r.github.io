@@ -1,2 +1,0 @@
-<span class="info-text-3">Physically Based Shading</span> with GGX BRDF.
-<span class="ex-link-2">CMake</span> <span class="ex-link-4">DirectX 11</span> <span class="ex-link-0">C++ 17</span> <span class="ex-link-3">HLSL</span> <a href="https://www.youtube.com/watch?v=p6w_qwCLJYc" class="ex-link-5">Youtube 🔗</a>

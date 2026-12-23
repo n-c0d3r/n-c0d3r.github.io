@@ -1,15 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NCoder: entrepreneur, sci-fi dreamer</title>
+  <meta name="description" content="NCoder is an entrepreneur and GPU programmer in Hanoi, Vietnam, building AntiMath, a system that searches for better algorithms.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="NCoder: entrepreneur, sci-fi dreamer">
+  <meta property="og:description" content="NCoder is an entrepreneur and GPU programmer in Hanoi, Vietnam, building AntiMath, a system that searches for better algorithms.">
+  <meta name="theme-color" content="#00d8f8">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/Quicksand-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+  <script src="assets/hero.js" defer></script>
 </head>
 <body>
-    <script>
+  <a class="skip" href="#main">Skip to content</a>
 
-        window.location.href = `${window.origin}/build/pages/about_me/page.html`;
+  <div class="band">
+    <div class="wrap">
+      <header class="site-header">
+        <a class="brand" href="index.html" aria-label="NCoder, home">
+          <svg viewBox="0 0 4 3" fill="currentColor" aria-hidden="true"><path d="M0 3V2A2 2 0 0 1 4 2V3A1 1 0 0 1 3 2A1 1 0 0 0 1 2A1 1 0 0 1 0 3Z"/></svg>
+          <span>NCoder</span>
+        </a>
+        <nav aria-label="Main">
+          <a href="index.html" aria-current="page">About</a>
+          <a href="projects.html">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </header>
+      <div class="hero" data-stage>
+        <div class="hero-copy">
+          <h1>I’m NCoder.<br>Entrepreneur, sci-fi dreamer.</h1>
+          <p>I’m a 21-year-old college dropout from Hanoi, Vietnam, with a background in render engines and GPU programming. Now I’m building AntiMath: swarms of tiny programs that search for better algorithms.</p>
+          <div class="actions">
+            <a class="button" href="https://antimath.github.io/">Visit AntiMath</a>
+            <a class="button quiet" href="projects.html">See the projects</a>
+          </div>
+        </div>
+        <div>
+          <div class="stage-view">
+            <svg viewBox="0 0 4 3" fill="currentColor" aria-hidden="true"><path d="M0 3V2A2 2 0 0 1 4 2V3A1 1 0 0 1 3 2A1 1 0 0 0 1 2A1 1 0 0 1 0 3Z"/></svg>
+            <canvas role="img" aria-label="The NCoder arch rendered live in 3D. Drag to orbit."></canvas>
+          </div>
+          <div class="stage-controls">
+            <fieldset class="views" aria-label="Render view">
+              <label><input type="radio" name="view" value="0" checked>Lit</label>
+              <label><input type="radio" name="view" value="1">Normal</label>
+              <label><input type="radio" name="view" value="2">Depth</label>
+              <label><input type="radio" name="view" value="3">Steps</label>
+            </fieldset>
+            <label class="roughness">Roughness <input type="range" name="roughness" min="0.06" max="1" step="0.01" value="0.22"></label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    </script>
+  <main id="main">
+    <section class="antimath">
+      <div class="wrap">
+        <div class="antimath-intro">
+          <div>
+          <h2>AntiMath</h2>
+          <p class="big">Normal math sits on the page and waits for a genius. I want math that goes looking by itself. I call it AntiMath.</p>
+          </div>
+          <div>
+          <p>This is very early. I have no working prototype yet. I am studying the first Runes right now.</p>
+          <p><a href="https://antimath.github.io/">Visit antimath.github.io</a></p>
+          </div>
+        </div>
+        <a class="shot" href="https://antimath.github.io/"><img src="assets/img/antimath-home.webp" width="1920" height="1080" alt="The AntiMath site: four glowing red glass triangles and the headline Math needs more primitives" loading="lazy"></a>
+        <ul class="tour">
+          <li>
+            <a class="shot" href="https://antimath.github.io/#problem"><img src="assets/img/antimath-compute.webp" width="1100" height="619" alt="2, 4, 8, 16, 32 answered by a giant model at 140 billion operations, drawn as a field of dots" loading="lazy"></a>
+            <p>Some problems need almost no compute</p>
+          </li>
+          <li>
+            <a class="shot" href="https://antimath.github.io/#runes"><img src="assets/img/antimath-rune.webp" width="1100" height="619" alt="A concept demo where a Rune spots that the sums of odd numbers are squares" loading="lazy"></a>
+            <p>Scratch work that notices</p>
+          </li>
+          <li>
+            <a class="shot" href="https://antimath.github.io/#future"><img src="assets/img/antimath-future.webp" width="1100" height="619" alt="Six fields AntiMath could speed up: AI, rendering, physics, engineering, biotech and computer science" loading="lazy"></a>
+            <p>Where it could lead, if the thesis holds</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <div class="feature">
+        <a class="shot" href="https://www.youtube.com/watch?v=_oPfejvvoxc"><img src="assets/img/oit-vg.webp" width="1600" height="906" alt="Transparent rocks rendered with virtual geometry in NRE, with debug panels open" loading="lazy"></a>
+        <div>
+          <h2>Exact transparency for virtual geometry</h2>
+          <p>Many overlapping transparent surfaces, drawn in the right order at massive geometric detail, without approximation. I began the research in 2024 inside NRE, my C++20 render engine, and reached a stable, exact version with multi-layer output in 2026.</p>
+          <p><a href="https://www.youtube.com/watch?v=_oPfejvvoxc">Watch the 2024 demo</a></p>
+        </div>
+      </div>
+      <div class="pair">
+        <figure>
+          <a class="shot" href="https://github.com/n-c0d3r/NRE"><img src="assets/img/ibl.webp" width="1600" height="934" alt="Stone and marble spheres on a beach, lit by the sky around them" loading="lazy"></a>
+          <figcaption>Image-based lighting in NRE</figcaption>
+        </figure>
+        <figure>
+          <a class="shot" href="https://www.youtube.com/watch?v=cJYO5oo_A3o&amp;t=65s"><img src="assets/img/mesh-clustering.webp" width="1000" height="563" alt="A dense scene coloured by mesh cluster" loading="lazy"></a>
+          <figcaption>Mesh clustering for GPU-driven rendering</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="wrap section">
+      <h2>My story so far</h2>
+      <ol class="journey">
+        <li>
+          <h3>Childhood</h3>
+          <p>It started with the first toy I made myself, crafted from the electric parts of broken ones.</p>
+        </li>
+        <li>
+          <h3>Age 11</h3>
+          <p>I went to secondary school, began learning Pascal, and joined some district programming contests.</p>
+        </li>
+        <li>
+          <h3>A first game</h3>
+          <p>After three years of studying I shifted my focus to video games with high-end graphics. Within a year and a half I had published my first small one, Ohhh.</p>
+          <a class="shot" href="https://play.google.com/store/apps/details?id=com.DNGames.Ohhh_Remake"><img src="assets/img/ohhh.webp" width="1000" height="572" alt="Title screen of the mobile game Ohhh" loading="lazy"></a>
+        </li>
+        <li>
+          <h3>2020 to 2021</h3>
+          <p>I began exploring more topics on my own, then met a mentor who trained me in computer graphics and game technologies. ING, my C++ game engine for Windows, comes from this stretch.</p>
+          <a class="shot" href="https://github.com/INGTechnologies/ING"><img src="assets/img/ing.webp" width="1000" height="572" alt="Logo of ING, a game engine for Windows" loading="lazy"></a>
+        </li>
+        <li>
+          <h3>2022 to 2023</h3>
+          <p>A lot happened. I felt bored of school and wanted to drop out. Fortunately I graduated, my self-learning kept going well, and I could finish projects I never thought I could.</p>
+          <a class="shot" href="https://www.youtube.com/watch?v=Phhg8GvmpT4"><img src="assets/img/gdr.webp" width="1000" height="560" alt="GPU-driven rendering demo running in the Unity editor" loading="lazy"></a>
+        </li>
+        <li>
+          <h3>2024</h3>
+          <p>I started NRE, my own render engine, and my research on transparency for virtual geometry. I also dropped out of college.</p>
+          <a class="shot" href="https://github.com/n-c0d3r/NRE"><img src="assets/img/hdri-sky.webp" width="1000" height="687" alt="An HDRI sky over a lake, rendered in NRE" loading="lazy"></a>
+        </li>
+        <li>
+          <h3>2025</h3>
+          <p>I worked as a graphics engineer at AtherLabs, a game studio in Vietnam, optimizing games for mobile and PC and developing graphics techniques. On the side I built a digital human project with a co-founder, which we later stopped.</p>
+        </li>
+        <li>
+          <h3>2026</h3>
+          <p>I built a game engine and the core technology for Abytek, an XR cloud computer. Pivoted due to wrong timing.</p>
+        </li>
+        <li>
+          <h3>November 2026</h3>
+          <p>I started AntiMath.</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="band site-footer" id="contact">
+    <div class="wrap">
+      <h2>Say hello.</h2>
+      <button class="email" type="button" data-copy="ncoderft3t@outlook.com" title="Copy email address">ncoderft3t@outlook.com</button>
+      <p class="copy-status" role="status" data-copy-status></p>
+      <ul class="social">
+        <li><a href="https://github.com/n-c0d3r">GitHub</a></li>
+        <li><a href="https://www.youtube.com/@n-c0d3r">YouTube</a></li>
+        <li><a href="https://www.linkedin.com/in/ncoderft3t/">LinkedIn</a></li>
+        <li><a href="https://x.com/NcoderFT3T">X</a></li>
+        <li><a href="https://www.facebook.com/tao.sang.543">Facebook</a></li>
+      </ul>
+      <svg class="mark" viewBox="0 0 4 3" aria-hidden="true"><path d="M0 3V2A2 2 0 0 1 4 2V3A1 1 0 0 1 3 2A1 1 0 0 0 1 2A1 1 0 0 1 0 3Z"/></svg>
+    </div>
+  </footer>
 </body>
 </html>
